@@ -1,0 +1,72 @@
+/* Crumbleworks — wreck-yard look: dark frame, warm wood and hazard yellow. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #1c1a17;
+  color: #f2ede4;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#wrap { max-width: 1280px; margin: 0 auto; padding: 10px 12px 18px; }
+#topbar {
+  display: flex; align-items: center; gap: 14px;
+  background: #2b2723; border: 1px solid #4a4238; border-radius: 10px;
+  padding: 8px 12px; margin-bottom: 10px; flex-wrap: wrap;
+}
+#top-job { font-weight: 800; font-size: 17px; color: #ffcf3f; letter-spacing: 0.4px; }
+#top-stats { display: flex; gap: 14px; font-size: 14px; font-weight: 600; }
+#top-stats span { white-space: nowrap; }
+#top-stars { color: #ffcf3f; letter-spacing: 2px; }
+#top-buttons { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
+button {
+  background: #3d3831; color: #f2ede4; border: 1px solid #5a5145;
+  border-radius: 7px; padding: 6px 10px; font-size: 13px; cursor: pointer;
+}
+button:hover { background: #4d463c; }
+button.big {
+  background: #e8c33c; color: #241d08; border-color: #c9a52a;
+  font-weight: 800; font-size: 16px; padding: 10px 18px;
+}
+button.big:hover { background: #ffd94d; }
+#stage { position: relative; border-radius: 10px; overflow: hidden; border: 1px solid #4a4238; }
+#game { display: block; width: 100%; height: auto; background: #7ec3ee; }
+#toolbar {
+  position: absolute; left: 10px; top: 10px;
+  display: flex; gap: 6px; flex-wrap: wrap; max-width: 560px;
+}
+#toolbar button {
+  background: rgba(43, 39, 35, 0.88); color: #f2ede4;
+  border: 1px solid #6b6154; font-weight: 700;
+}
+#toolbar button.active { background: #e8c33c; color: #241d08; border-color: #c9a52a; }
+#toolbar select {
+  background: rgba(43, 39, 35, 0.88); color: #f2ede4;
+  border: 1px solid #6b6154; border-radius: 7px; padding: 6px 8px; font-size: 13px;
+}
+#toolbar.hidden { display: none; }
+#hint {
+  position: absolute; left: 10px; bottom: 10px;
+  background: rgba(28, 26, 23, 0.8); border-radius: 7px; padding: 6px 10px;
+  font-size: 13px; max-width: 620px;
+}
+#title-screen, #complete-screen {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: rgba(20, 17, 14, 0.45); text-align: center; padding: 20px;
+}
+#title-screen h1 {
+  margin: 0; font-size: 64px; letter-spacing: 4px; color: #ffcf3f;
+  text-shadow: 0 4px 0 #7d5426, 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+#title-screen .sub { margin: 4px 0 14px; font-size: 20px; font-weight: 700; color: #ffd94d; }
+#title-screen .how { margin: 6px 0; max-width: 640px; font-size: 15px; line-height: 1.5; }
+#complete-screen h2 { margin: 0 0 8px; font-size: 40px; color: #7ee081; }
+#complete-stars { font-size: 44px; color: #ffcf3f; letter-spacing: 6px; }
+#complete-screen p { margin: 4px 0; font-size: 17px; }
+.row { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; justify-content: center; }
+.hidden { display: none !important; }
+#toast {
+  position: absolute; left: 50%; bottom: 52px; transform: translateX(-50%);
+  background: rgba(28, 26, 23, 0.9); border: 1px solid #6b6154; border-radius: 7px;
+  padding: 8px 14px; font-size: 14px;
+}
+#foot { margin-top: 10px; font-size: 13px; color: #a99e8d; text-align: center; }

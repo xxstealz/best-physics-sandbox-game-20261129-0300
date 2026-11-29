@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crumbleworks — Wreck Yard Sandbox</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div id="wrap">
+  <div id="topbar">
+    <div id="top-job">Crumbleworks</div>
+    <div id="top-stats">
+      <span id="top-balls">Balls 3/3</span>
+      <span id="top-pct">Down 0% / 60%</span>
+      <span id="top-score">Score 0</span>
+      <span id="top-stars">☆☆☆</span>
+    </div>
+    <div id="top-buttons">
+      <button id="btn-sound">🔊 Sound</button>
+      <button id="btn-gravity">Gravity: on</button>
+      <button id="btn-sandbox-top">Sandbox</button>
+      <button id="btn-clear">Clear</button>
+      <button id="btn-restart">Restart</button>
+    </div>
+  </div>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="toolbar"></div>
+    <div id="hint">Drag back from the slingshot to launch!</div>
+    <div id="title-screen">
+      <h1>CRUMBLEWORKS</h1>
+      <p class="sub">Wreck Yard Sandbox</p>
+      <p class="how">Build towers, bridges and machines from blocks, planks, ropes and wheels —
+      then knock them down. In each demolition job you get a few wrecking balls from the
+      slingshot: bring enough of the structure to the ground to earn stars.</p>
+      <p class="how">Tools 1–8 · R restart · G gravity · M mute · P pause · Grab parts to fling them · Bombs go boom.</p>
+      <div class="row">
+        <button id="btn-start" class="big">Start Job 1</button>
+        <button id="btn-sandbox" class="big">Free Sandbox</button>
+      </div>
+    </div>
+    <div id="complete-screen" class="hidden">
+      <h2 id="complete-title">Demolished!</h2>
+      <div id="complete-stars">★★★</div>
+      <p id="complete-pct">Structure down: 0%</p>
+      <p id="complete-score">Score: 0</p>
+      <div class="row">
+        <button id="btn-next" class="big">Next job</button>
+        <button id="btn-retry">Retry job</button>
+        <button id="btn-title">Title</button>
+      </div>
+    </div>
+    <div id="toast" class="hidden"></div>
+  </div>
+  <div id="foot">Crumbleworks — an original physics sandbox. Blocks, planks, ropes, wheels, bombs. Build it, break it, build it better.</div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
